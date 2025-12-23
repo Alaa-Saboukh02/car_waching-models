@@ -1,0 +1,14 @@
+names:
+- b
+- normal car
+- washing car
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: washing-car-6belb
+  url: https://universe.roboflow.com/allaaasaboukh/washing-car-6belb/dataset/6
+  version: 6
+  workspace: allaaasaboukh
+test: ../test/images
+train: ../train/images
+val: ../valid/images
